@@ -30,6 +30,8 @@ npm test
 
 To run a subset while working, skip that check: `SKIP_COVERAGE_GATE=1 npx playwright test -g "copy"`.
 
+The same tests run automatically on every pull request and on pushes to `main` (`.github/workflows/test.yml`), so a change that lowers coverage or breaks the page shows up as a failed check before it can be merged.
+
 The expected name, bio, email and links live in `tests/site.js`. Update that file when the content changes.
 
 ## Deploying
