@@ -1,6 +1,5 @@
 /* Base reset */
 body { margin: 0; }
-[hidden] { display: none !important; }
 img { max-width: 100%; }
 
 /* Layout: one narrow left-aligned column. Avatar and name on top, link rows divided by hairlines, contact at the bottom. */
