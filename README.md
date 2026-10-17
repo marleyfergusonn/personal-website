@@ -16,6 +16,22 @@ Links, bio and contact details are plain HTML inside `<main>` in `index.html`. C
 
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder and visit `http://localhost:8000`.
 
+## Tests
+
+Tests run in a real Chromium browser with [Playwright](https://playwright.dev). They check the content, every link (destination, new-tab behavior, keyboard order, hover and focus states), the profile photo fallback, the copy-email button, light and dark themes, reduced motion, and layout from 320px to 1280px wide.
+
+```sh
+npm install
+npm run test:setup   # one time: downloads Chromium
+npm test
+```
+
+**Coverage must stay at 100%.** While the tests run, Chromium records which CSS rules in `styles.css` and which lines of the inline script actually ran. A final check fails the run if any rule or line was never exercised, and names it. So when you add a rule or a function, add a test that triggers it.
+
+To run a subset while working, skip that check: `SKIP_COVERAGE_GATE=1 npx playwright test -g "copy"`.
+
+The expected name, bio, email and links live in `tests/site.js`. Update that file when the content changes.
+
 ## Deploying
 
 Hosted with GitHub Pages from the `main` branch, root folder (Settings > Pages). A custom domain can be added later in the same settings page, plus the matching DNS records at the registrar.
