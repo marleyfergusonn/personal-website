@@ -19,10 +19,15 @@ test("has the right title, language and page metadata", async ({ page }) => {
   await expect(page.locator('link[rel="icon"]')).toHaveAttribute("href", /^data:image\/svg\+xml,/);
 });
 
-test("shows the name, bio and section labels", async ({ page }) => {
+test("shows the name, bio and the Contact label", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(site.name);
   await expect(page.locator(".tagline")).toHaveText(site.bio);
-  await expect(page.locator(".label")).toHaveText(["Elsewhere", "Contact"]);
+  await expect(page.locator(".label")).toHaveText(["Contact"]);
+});
+
+test("the links list has no visible heading but is labeled for screen readers", async ({ page }) => {
+  await expect(page.getByText("Elsewhere")).toHaveCount(0);
+  await expect(page.getByRole("list", { name: "Links" })).toBeVisible();
 });
 
 test("shows the copyright footer", async ({ page }) => {
