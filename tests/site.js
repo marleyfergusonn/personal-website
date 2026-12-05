@@ -1,7 +1,7 @@
 // What the page is supposed to say and link to. Change these when the site changes.
 export const site = {
   name: "Marley Ferguson",
-  bio: "NYC based dance floor reporter",
+  bio: "NYC Dance Floor Reporter",
   email: "marleyferg@gmail.com",
   links: [
     { name: "Instagram", href: "https://www.instagram.com/marleyfergusonn/", handle: "@marleyfergusonn" },
