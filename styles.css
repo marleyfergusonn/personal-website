@@ -3,25 +3,17 @@ body { margin: 0; }
 img { max-width: 100%; }
 
 /* Layout: one narrow left-aligned column. Avatar and name on top, link rows divided by hairlines, contact at the bottom. */
+/* Always dark: one palette for every device, whatever its light or dark setting. */
 :root {
-  --bg: #f6f6f4;
-  --fg: #14151a;
-  --muted: #6b6d76;
-  --line: #dcdcd8;
-  --accent: #2f4bd6;
+  color-scheme: dark;
+  --bg: #0e0f13;
+  --fg: #ececf0;
+  --muted: #8b8d98;
+  --line: #24252c;
+  --accent: #8fa2ff;
   --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
   --font-body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "DM Mono", ui-monospace, Menlo, Consolas, monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0e0f13; --fg: #ececf0; --muted: #8b8d98; --line: #24252c; --accent: #8fa2ff;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #0e0f13; --fg: #ececf0; --muted: #8b8d98; --line: #24252c; --accent: #8fa2ff;
-  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
