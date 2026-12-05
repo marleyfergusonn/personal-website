@@ -6,7 +6,7 @@ Personal link page for Marley Ferguson. Static files, no build step.
 
 - `index.html` holds the markup and a small script for the copy-email button.
 - `styles.css` holds all styling.
-- `profile.jpg` (not committed yet) is the profile photo. Add it next to `index.html`. Until it exists, the page shows the initials "MF". A square image around 400x400 works well.
+- `profile.jpg` is the profile photo (square, 480x480). Replace it with another square image to change it. If the file is missing, the page falls back to the initials "MF".
 
 ## Editing
 
