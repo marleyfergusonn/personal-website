@@ -1,5 +1,5 @@
 import { test, expect } from "./fixtures.js";
-import { site, themes } from "./site.js";
+import { site, theme } from "./site.js";
 
 test.beforeEach(async ({ page }) => {
   await page.goto("/");
@@ -70,14 +70,14 @@ test("hovering a link nudges it, tints it and moves the arrow", async ({ page })
   await expect(a).toHaveCSS("padding-left", "0px");
   await a.hover();
   await expect(a).toHaveCSS("padding-left", "8px");
-  await expect(a).toHaveCSS("color", themes.light.accent);
+  await expect(a).toHaveCSS("color", theme.accent);
   await expect(a.locator(".arrow")).toHaveCSS("transform", "matrix(1, 0, 0, 1, 3, -3)");
 });
 
 test("hovering the email or the Copy button highlights it", async ({ page }) => {
   await page.locator("a.email").hover();
-  await expect(page.locator("a.email")).toHaveCSS("color", themes.light.accent);
+  await expect(page.locator("a.email")).toHaveCSS("color", theme.accent);
   await page.locator("#copy").hover();
-  await expect(page.locator("#copy")).toHaveCSS("border-top-color", themes.light.accent);
-  await expect(page.locator("#copy")).toHaveCSS("color", themes.light.accent);
+  await expect(page.locator("#copy")).toHaveCSS("border-top-color", theme.accent);
+  await expect(page.locator("#copy")).toHaveCSS("color", theme.accent);
 });

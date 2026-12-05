@@ -11,11 +11,8 @@ export const site = {
   ],
 };
 
-// Values from the color tokens in styles.css.
-export const themes = {
-  light: { bg: "rgb(246, 246, 244)", fg: "rgb(20, 21, 26)", muted: "rgb(107, 109, 118)", accent: "rgb(47, 75, 214)" },
-  dark: { bg: "rgb(14, 15, 19)", fg: "rgb(236, 236, 240)", muted: "rgb(139, 141, 152)", accent: "rgb(143, 162, 255)" },
-};
+// Values from the color tokens in styles.css. The site is always dark.
+export const theme = { bg: "rgb(14, 15, 19)", fg: "rgb(236, 236, 240)", muted: "rgb(139, 141, 152)", accent: "rgb(143, 162, 255)" };
 
 // A 1x1 PNG, used to stand in for profile.jpg.
 export const onePixelImage = Buffer.from(
