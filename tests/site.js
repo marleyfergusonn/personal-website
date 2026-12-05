@@ -7,6 +7,7 @@ export const site = {
     { name: "Instagram", href: "https://www.instagram.com/marleyfergusonn/", handle: "@marleyfergusonn" },
     { name: "TikTok", href: "https://www.tiktok.com/@marleyfergusonn", handle: "@marleyfergusonn" },
     { name: "Spotify", href: "https://open.spotify.com/user/gummmie", handle: "Marley Ferguson" },
+    { name: "Mondaysover", href: "https://mondaysover.com/i/a4k47jvx", handle: "mondaysover.com" },
   ],
 };
 
