@@ -15,7 +15,8 @@ test("has the right title, language and page metadata", async ({ page }) => {
   await expect(page.locator('meta[property="og:title"]')).toHaveAttribute("content", site.name);
   await expect(page.locator('meta[property="og:description"]')).toHaveAttribute("content", `${site.bio}.`);
   await expect(page.locator('meta[name="viewport"]')).toHaveAttribute("content", /width=device-width/);
-  await expect(page.locator('meta[name="color-scheme"]')).toHaveAttribute("content", "light dark");
+  await expect(page.locator('meta[name="color-scheme"]')).toHaveAttribute("content", "dark");
+  await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute("content", "#0e0f13");
   await expect(page.locator('link[rel="icon"]')).toHaveAttribute("href", /^data:image\/svg\+xml,/);
 });
 

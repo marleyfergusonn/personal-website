@@ -10,7 +10,7 @@ Personal link page for Marley Ferguson. Static files, no build step.
 
 ## Editing
 
-Links, bio and contact details are plain HTML inside `<main>` in `index.html`. Colors and fonts are CSS variables at the top of `styles.css`, with separate values for light and dark mode.
+Links, bio and contact details are plain HTML inside `<main>` in `index.html`. Colors and fonts are CSS variables at the top of `styles.css`. The site is always dark, whatever the visitor's device setting.
 
 ## Previewing locally
 
@@ -18,7 +18,7 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder a
 
 ## Tests
 
-Tests run in a real Chromium browser with [Playwright](https://playwright.dev). They check the content, every link (destination, new-tab behavior, keyboard order, hover and focus states), the profile photo fallback, the copy-email button, light and dark themes, reduced motion, and layout from 320px to 1280px wide.
+Tests run in a real Chromium browser with [Playwright](https://playwright.dev). They check the content, every link (destination, new-tab behavior, keyboard order, hover and focus states), the profile photo fallback, the copy-email button, the always-dark theme and its contrast, reduced motion, and layout from 320px to 1280px wide.
 
 ```sh
 npm install
